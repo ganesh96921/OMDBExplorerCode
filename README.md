@@ -63,6 +63,7 @@ properties
 Copy code
 server.port=8080
 omdb.api.key=YOUR_OMDB_API_KEY_HERE
+API_KEY=55a85dfb
 Do not hard-code the API key in Java or React code.
 Always use @Value("${omdb.api.key}") in the service.
 
